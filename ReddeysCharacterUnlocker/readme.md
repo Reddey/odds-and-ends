@@ -21,6 +21,7 @@ In multiplayer, other players do not need the addon installed for it to work.
 v1.1
 - Updated version text to match release version (Before was 0.1.3)
 - Removed spammy debug messages in log file.
+
 v1.0
 - Release
 - Adds G4-A and Albino as selectable characters. Albino retains the same page as if using the cheat mode. G4-A gets new written description and image (Currently placeholder). G4-A starts with Prototype.
