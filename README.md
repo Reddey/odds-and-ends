@@ -4,12 +4,12 @@ Congratulations! You've found your way to my repo of varied modding files. Here 
 ## Gunsaw
 | Project | Repository | Release | License |
 | ---------|--------------------------------------------|------------------------------------------------- | ----------------------- |
-| ImageSaw | [Repo](https://github.com/Reddey/ImageSaw) | [Tool](https://reddey.github.io/ImageSaw/webapp/)| GNU GPL-3.0 |
-| GunSpray | [Repo](https://github.com/Reddey/GunSpray) | [Release](https://github.com/Reddey/GunSpray/releases/)| GNU GPL-3.0 |
+| ImageSaw | [Repo](https://github.com/Reddey/ImageSaw) | [Tool Link](https://reddey.github.io/ImageSaw/webapp/)| GNU GPL-3.0 |
+| GunSpray | [Repo](https://github.com/Reddey/GunSpray) | [Releases](https://github.com/Reddey/GunSpray/releases/)| GNU GPL-3.0 |
 | Speak & Saw | [Repo](https://github.com/Reddey/Speak-And-Saw) | Not Released Yet| GNU GPL-3.0 |
 | ScopeLens | Localized Here | Not Released Yet| DBAA 1.0 |
 | Reddey's Chat Logger | Localized Here | Not Released Yet|DBAA 1.0 |
-| Reddey's Character Unlocker | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/ReddeysCharacterUnlocker) | [Release](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ReddeysCharacterUnlocker/ReddeysCharacterUnlocker.dll)|DBAA 1.0 |
+| Reddey's Character Unlocker | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/ReddeysCharacterUnlocker) | [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ReddeysCharacterUnlocker/ReddeysCharacterUnlocker.dll)|DBAA 1.0 |
 | Reddey's KHRAI Integration | Localized Here | Not Released Yet|DBAA 1.0 |
 | Reddey's Tail Controller | Localized Here | Not Released Yet|DBAA 1.0 |
 
