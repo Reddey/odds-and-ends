@@ -7,7 +7,7 @@ Congratulations! You've found your way to my repo of varied modding files. Here 
 | ImageSaw | [Repo](https://github.com/Reddey/ImageSaw) | [Tool](https://reddey.github.io/ImageSaw/webapp/)| GNU GPL-3.0 |
 | GunSpray | [Repo](https://github.com/Reddey/GunSpray) | [Release](https://github.com/Reddey/GunSpray/releases/)| GNU GPL-3.0 |
 | Speak & Saw | [Repo](https://github.com/Reddey/Speak-And-Saw) | Not Released Yet| GNU GPL-3.0 |
-| Reddey's Camera Tools | Localized Here | Not Released Yet| DBAA 1.0 |
+| ScopeLens | Localized Here | Not Released Yet| DBAA 1.0 |
 | Reddey's Chat Logger | Localized Here | Not Released Yet|DBAA 1.0 |
 | Reddey's Character Unlocker | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/ReddeysCharacterUnlocker) | [Release](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ReddeysCharacterUnlocker/ReddeysCharacterUnlocker.dll)|DBAA 1.0 |
 | Reddey's KHRAI Integration | Localized Here | Not Released Yet|DBAA 1.0 |
