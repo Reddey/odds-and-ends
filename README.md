@@ -11,7 +11,7 @@ Congratulations! You've found your way to my repo of varied modding files. Here 
 | Reddey's Chat Logger | Localized Here | Not Released Yet|DBAA 1.0 |
 | Reddey's Character Unlocker | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/ReddeysCharacterUnlocker) | [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ReddeysCharacterUnlocker/ReddeysCharacterUnlocker.dll)|DBAA 1.0 |
 | Reddey's KHRAI Integration | Localized Here | Not Released Yet|DBAA 1.0 |
-| Reddey's Tail Controller | Localized Here | Not Released Yet|DBAA 1.0 |
+| TailPuppet| Localized Here | Not Released Yet|DBAA 1.0 |
 | SawSound | Localized Here | Not Released Yet |DBAA 1.0|
 | Expieressions | Localized Here | Not Released Yet |DBAA 1.0|
 
