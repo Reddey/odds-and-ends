@@ -2,7 +2,7 @@
 ## General Info
 BepInEx Plugin that allows you to zoom in the game camera by up to 300%.
 
-## Download (TBA)
+## [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ScopeLens/ScopeLens.dll)
 
 ## Data For Nerds
 - Author: Reddey
