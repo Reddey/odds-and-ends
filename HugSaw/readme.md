@@ -27,6 +27,3 @@ v0.0
 - Placeholder dialogue yet to be changed.
 - Client side, rigidbody animated parts on the player (Tail, Scarf, Etc.) remain stationary where the hug was initiated, not following the players shift.
 - Dialogue from hugging is visible only client-side.
-
-## Additional notes
-A companion application for TizenOS based smartwatches is also planned that will hypothetically allow some more features to be implemented, such as tail wagging based on wearers heart-rate and controlling the tail by moving your hand. TizenOS only as that's the operating system my watch runs.
