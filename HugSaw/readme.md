@@ -29,3 +29,5 @@ v0.0
 - ~~Dialogue from hugging is visible only client-side.~~
 - Sometimes the player is considered moving when stationary, preventing hugs.
 - Player shifting closer hug target is only visible client side. Hug target (Or other players) do not see the hugger getting in closer.
+- As of GSMP 0.5.4, hugging no longer broadcasts a chat message as intended.
+- Albino using experiment lines (Expected behaviour, but intended to have differing dialogue)
