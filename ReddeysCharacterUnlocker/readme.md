@@ -8,7 +8,7 @@ Simple BepInEx plugin that adds the G4-A and Albino as selectable characters in 
 - Author: Reddey
 - Current Version: 1.1
 - Dependencies: BepInEx
-- Multiplayer Compatibility: Yes (Pan4ur's Gunsaw Multiplayer Mod tested)
+- Multiplayer Compatibility: Yes (Pan4ur's Gunsaw Multiplayer Mod tested, version 0.5.4)
 - Client-sided
 In multiplayer, other players do not need the addon installed for it to work.
 
