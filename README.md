@@ -9,7 +9,7 @@ Congratulations! You've found your way to my repo of varied modding files. Here 
 | Speak & Saw | [Repo](https://github.com/Reddey/Speak-And-Saw) | Not Released Yet| GNU GPL-3.0 |
 | HugSaw | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/HugSaw) | Not Released Yet|DBAA 1.0 |
 | ScopeLens | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/ScopeLens) | [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ScopeLens/ScopeLens.dll)| DBAA 1.0 |
-| SawLog | Localized Here | Not Released Yet|DBAA 1.0 |
+| SawLog | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/SawLog) | [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/SawLog/SawLog.dll)|DBAA 1.0 |
 | Reddey's Character Unlocker | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/ReddeysCharacterUnlocker) | [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ReddeysCharacterUnlocker/ReddeysCharacterUnlocker.dll)|DBAA 1.0 |
 | Reddey's KHRAI Integration | Localized Here | Not Released Yet|DBAA 1.0 |
 | TailPuppet| [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/TailPuppet) | Not Released Yet|DBAA 1.0 |
