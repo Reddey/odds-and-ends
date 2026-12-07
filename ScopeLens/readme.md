@@ -8,7 +8,7 @@ BepInEx Plugin that allows you to zoom in the game camera by up to 300%.
 - Author: Reddey
 - Current Version: 1.0
 - Dependencies: BepInEx
-- Multiplayer Compatibility: Yes (Pan4ur's Gunsaw Multiplayer Mod tested)
+- Multiplayer Compatibility: Yes (Pan4ur's Gunsaw Multiplayer Mod tested, version 0.5.4)
 - Client-sided
 In multiplayer, other players do not need the addon installed for it to work.
 
