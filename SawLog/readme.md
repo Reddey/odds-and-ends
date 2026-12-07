@@ -7,7 +7,7 @@ Simple BepInEx plugin that logs the multiplayer chat, saving each chat from each
 ## Data For Nerds
 - Author: Reddey
 - Current Version: 1.0
-- Dependencies: BepInEx, [Pan4ur's Gunsaw Multiplayer Mod](https://github.com/Pan4ur/Gunsaw-Multiplayer-Mod)
+- Dependencies: BepInEx, [Pan4ur's Gunsaw Multiplayer Mod (Verified working 0.5.4)](https://github.com/Pan4ur/Gunsaw-Multiplayer-Mod)
 - Multiplayer Compatibility: Yes, won't work without it.
 - Client-sided
 
