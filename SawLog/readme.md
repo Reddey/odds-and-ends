@@ -2,7 +2,7 @@
 ## General Info
 Simple BepInEx plugin that logs the multiplayer chat, saving each chat from each game session to a new file created in /root/BepInEx/ChatLogs. It will log Lobby changes (Joining or Leaving), Who leaves and joins the lobby, system messages and normal messages (ofcourse) while stripping rich text tags. Each message will have a timestamp attached. Every time the game is restarted, a new log file is created. **THE FILES DO NOT GET AUTOMATICALLY DELETED! YOU WILL HAVE TO MANUALLY CLEAN UP LOG FILES (Though they do not reach a large size thankfully, you should still do it semi-regularly!)**
 
-## Download (To be added)
+## [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/SawLog/SawLog.dll)
 
 ## Data For Nerds
 - Author: Reddey
