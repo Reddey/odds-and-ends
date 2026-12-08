@@ -11,9 +11,9 @@ Congratulations! You've found your way to my repo of varied modding files. Here 
 | ScopeLens | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/ScopeLens) | [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ScopeLens/ScopeLens.dll)| DBAA 1.0 |
 | SawLog | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/SawLog) | [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/SawLog/SawLog.dll)|DBAA 1.0 |
 | Reddey's Character Unlocker | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/ReddeysCharacterUnlocker) | [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/ReddeysCharacterUnlocker/ReddeysCharacterUnlocker.dll)|DBAA 1.0 |
-| Reddey's KHRAI Integration | Localized Here | Not Released Yet|DBAA 1.0 |
 | TailPuppet| [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/TailPuppet) | Not Released Yet|DBAA 1.0 |
 | SawSound | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/SawSound) | Not Released Yet |DBAA 1.0|
+| SRDFFS | Localized Here | Not Released Yet | DBAA 1.0|
 | Gunsaw Hardcore| Localized Here|Not Released Yet| DBAA 1.0|
 | Expieressions | Localized Here | Not Released Yet |DBAA 1.0|
 
