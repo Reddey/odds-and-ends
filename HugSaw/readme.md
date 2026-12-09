@@ -2,7 +2,7 @@
 ## General Info
 BepInEx plugin that will allow you to hug other players or NPCs. Hugs will boost your health regeneration rate by 10%, will make your character say a line, and visually shift you closer to the hug target.
 
-## Download (To be added)
+## [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/HugSaw/HugSaw.dll)
 
 ## Data For Nerds
 - Author: Reddey
@@ -24,5 +24,5 @@ v0.0
 ## Known issues
 
 ## Planned features
--- Leverage new emote feature from GSMP 0.5.4 to potentially achieve a better hugging animation
--- Write 256 new lines of dialogue for specific sawian interactions (Ex. Baron - Milky / Milky - Expie / G4-A - Dune, etc.)
+- Leverage new emote feature from GSMP 0.5.4 to potentially achieve a better hugging animation
+- Write 256 new lines of dialogue for specific sawian interactions (Ex. Baron - Milky / Milky - Expie / G4-A - Dune, etc.)
