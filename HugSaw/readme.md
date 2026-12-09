@@ -24,7 +24,7 @@ v0.0
 ## Known issues
 - ~~Players become invisible when hugging other players / NPCs in multiplayer.~~
 - ~~Dialogue is too small.~~
-- Placeholder dialogue yet to be changed. 71,77% [61/85] Done
+- Placeholder dialogue yet to be changed. 94.12% [80/85] Done
 - ~~Client side, rigidbody animated parts on the player (Tail, Scarf, Etc.) remain stationary where the hug was initiated, not following the players shift.~~
 - ~~Dialogue from hugging is visible only client-side.~~
 - ~~Sometimes the player is considered moving when stationary, preventing hugs.~~
