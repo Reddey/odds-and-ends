@@ -18,6 +18,10 @@ In multiplayer, other players do not need the addon installed for it to work. Vi
 3. Play and enjoy.
 
 ## Changelog
+v1.0
+- Release
+- Press "I" to hug other players or NPCs. Keybind can be changed in config options.
+
 v0.0
 - Subpage created
 
