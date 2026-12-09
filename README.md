@@ -15,7 +15,6 @@ Congratulations! You've found your way to my repo of varied modding files. Here 
 | SawSound | [Localized Here](https://github.com/Reddey/odds-and-ends/tree/main/SawSound) | Not Released Yet |DBAA 1.0|
 | SRDFFS | Localized Here | Not Released Yet | DBAA 1.0|
 | Gunsaw Hardcore| Localized Here|Not Released Yet| DBAA 1.0|
-| Expieressions | Localized Here | Not Released Yet |DBAA 1.0|
 
 ## Minecraft
 | Project | Repository | Release | License | 
