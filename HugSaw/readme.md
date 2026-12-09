@@ -6,7 +6,7 @@ BepInEx plugin that will allow you to hug other players or NPCs. Hugs will boost
 
 ## Data For Nerds
 - Author: Reddey
-- Current Version: 1.0
+- Current Version: 1.1
 - Dependencies: BepInEx
 - Multiplayer Compatibility: Yes (Pan4ur's Gunsaw Multiplayer Mod tested)
 - Client-sided
@@ -18,6 +18,9 @@ In multiplayer, other players do not need the addon installed for it to work. Vi
 3. Play and enjoy.
 
 ## Changelog
+v1.1
+- Fixed voyager lines having the wrong color tag.
+
 v1.0
 - Release
 - Press "I" to hug other players or NPCs. Keybind can be changed in config options.
@@ -26,7 +29,7 @@ v0.0
 - Subpage created
 
 ## Known issues
-- Voyager lines broken
+- None
 
 ## Planned features
 - Leverage new emote feature from GSMP 0.5.4 to potentially achieve a better hugging animation
