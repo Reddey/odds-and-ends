@@ -6,7 +6,7 @@ BepInEx plugin that will allow you to hug other players or NPCs. Hugs will boost
 
 ## Data For Nerds
 - Author: Reddey
-- Current Version: Unreleased
+- Current Version: 1.0
 - Dependencies: BepInEx
 - Multiplayer Compatibility: Yes (Pan4ur's Gunsaw Multiplayer Mod tested)
 - Client-sided
