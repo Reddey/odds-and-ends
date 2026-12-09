@@ -26,6 +26,7 @@ v0.0
 - Subpage created
 
 ## Known issues
+- Voyager lines broken
 
 ## Planned features
 - Leverage new emote feature from GSMP 0.5.4 to potentially achieve a better hugging animation
