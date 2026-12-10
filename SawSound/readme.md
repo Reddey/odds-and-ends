@@ -21,4 +21,6 @@ v0.0
 - Subpage created
 
 ## Known issues
-- None
+- GSMP 0.5.4 broke multiplayer sound feedback
+- Search feature is extremely buggy and most likely will be replaced with a new system
+- Undescriptive file names are extremely common, will probably go through and rename each sound file individually in the menu myself.
