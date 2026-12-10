@@ -23,6 +23,3 @@ v0.0
 
 ## Known issues
 - None
-
-## Additional notes
-A companion application for TizenOS based smartwatches is also planned that will hypothetically allow some more features to be implemented, such as tail wagging based on wearers heart-rate and controlling the tail by moving your hand. TizenOS only as that's the operating system my watch runs.
