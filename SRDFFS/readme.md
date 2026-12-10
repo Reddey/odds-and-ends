@@ -1,0 +1,25 @@
+# Stay Ragdolled For Fucks Sake
+## General Info
+Extremely simple BepInEx plugin to add a ragdoll toggle. That's it. When you double-tap you ragdoll key, you will toggle ragdoll. Double-tap it again to exit the ragdoll toggle. Holding the ragdoll key will ragdoll you normally for as long as the key is held.
+
+## Download (To be added)
+
+## Data For Nerds
+- Author: Reddey
+- Current Version: Unreleased
+- Dependencies: BepInEx
+- Multiplayer Compatibility: Yes (Pan4ur's Gunsaw Multiplayer Mod tested)
+- Client-sided
+In multiplayer, other players do not need the addon installed for it to work.
+
+## Installation
+1. Download "srdffs.dll"
+2. Place it in Gunsaw/BepInEx/plugins/
+3. Play and enjoy.
+
+## Changelog
+v0.0
+- Subpage created
+
+## Known issues
+- None
