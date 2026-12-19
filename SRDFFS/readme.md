@@ -2,11 +2,11 @@
 ## General Info
 Extremely simple BepInEx plugin to add a ragdoll toggle. That's it. When you double-tap you ragdoll key, you will toggle ragdoll. Double-tap it again to exit the ragdoll toggle. Holding the ragdoll key will ragdoll you normally for as long as the key is held.
 
-## Download (To be added)
+## [Download](https://github.com/Reddey/odds-and-ends/raw/refs/heads/main/SRDFFS/srdffs.dll)
 
 ## Data For Nerds
 - Author: Reddey
-- Current Version: Unreleased
+- Current Version: 1.0
 - Dependencies: BepInEx
 - Multiplayer Compatibility: Yes (Pan4ur's Gunsaw Multiplayer Mod tested)
 - Client-sided
@@ -18,6 +18,9 @@ In multiplayer, other players do not need the addon installed for it to work.
 3. Play and enjoy.
 
 ## Changelog
+v1.0
+- Release
+
 v0.0
 - Subpage created
 
