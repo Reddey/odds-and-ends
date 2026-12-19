@@ -25,4 +25,4 @@ v0.0
 - Subpage created
 
 ## Known issues
-- None
+- Version in BepInEx log is reported as 0.1.3, this isn't wrong. This is just the internal version number and update 1.1 will update it to have parity with the version listed in GitHub.
